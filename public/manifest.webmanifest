@@ -1,0 +1,17 @@
+{
+  "name": "Is It Canon?",
+  "short_name": "Is It Canon?",
+  "description": "A local-first continuity archive for fictional worlds.",
+  "start_url": "/is-it-canon/",
+  "display": "standalone",
+  "background_color": "#fbf3e4",
+  "theme_color": "#24170f",
+  "icons": [
+    {
+      "src": "/is-it-canon/app-icon.svg",
+      "sizes": "192x192",
+      "type": "image/svg+xml"
+    }
+  ]
+}
+

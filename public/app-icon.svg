@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192" role="img" aria-label="Is It Canon? app icon">
+  <rect width="192" height="192" rx="40" fill="#24170f"/>
+  <path d="M52 32h68c15 0 24 9 24 24v86c0 6-4 10-10 10H59c-13 0-21-8-21-21V47c0-9 6-15 14-15Z" fill="#f1dfbd"/>
+  <path d="M60 45h59c10 0 16 6 16 16v76H63c-10 0-16-6-16-16V58c0-8 5-13 13-13Z" fill="#fff7e8"/>
+  <path d="M74 80h45M74 102h36M74 124h50" stroke="#6f4d2f" stroke-width="9" stroke-linecap="round"/>
+  <path d="M132 32v61l-16-12-15 12V32" fill="#a94f3f"/>
+</svg>
+

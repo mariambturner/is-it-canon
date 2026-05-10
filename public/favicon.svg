@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Is It Canon?">
+  <rect width="64" height="64" rx="14" fill="#24170f"/>
+  <path d="M18 14h22c5 0 8 3 8 8v28c0 2-1 3-3 3H20c-4 0-7-3-7-7V19c0-3 2-5 5-5Z" fill="#f1dfbd"/>
+  <path d="M20 18h19c4 0 6 2 6 6v25H21c-3 0-5-2-5-5V22c0-2 2-4 4-4Z" fill="#fff7e8"/>
+  <path d="M24 28h15M24 35h12M24 42h17" stroke="#6f4d2f" stroke-width="3" stroke-linecap="round"/>
+  <path d="M44 14v20l-5-4-5 4V14" fill="#a94f3f"/>
+</svg>
+
